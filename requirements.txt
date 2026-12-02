@@ -1,0 +1,9 @@
+# Tested with Python 3.9 (works on 3.8 - 3.11).
+# mediapipe is pinned: versions 0.10.30+ removed the `mp.solutions` API used here.
+opencv-python>=4.5,<5
+mediapipe==0.10.14
+numpy>=1.21,<2
+pyautogui>=0.9.54
+screen-brightness-control>=0.20
+pycaw>=20230407; sys_platform == "win32"
+comtypes>=1.1.14; sys_platform == "win32"
